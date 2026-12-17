@@ -209,7 +209,7 @@
 | Nostalgia FM | [stream](https://azura.abcorp.es/radio/8040/live) | [web](https://nostalgiafm.es/web/) | [logo](https://graph.facebook.com/nostalgiaspain/picture?width=200&height=200) | - | - |
 | Onda Cádiz Radio | [m3u8](https://ondacadiztv.es:30443/ocr/directo_radio/playlist.m3u8) | [web](https://ondacadiz.es/radio/directo) | [logo](https://graph.facebook.com/ondacadiz/picture?width=200&height=200) | - | - |
 | Radio Planeta | [stream](https://radioplaneta.emitironline.com) | [web](https://www.radioplaneta.com) | [logo](https://yt3.ggpht.com/ytc/AKedOLRETQgEcm3bzxRJOct7AMt2oYneaikmoSjYi_GqxQ=s200-c-k-c0x00ffffff-no-rj) | - | - |
-| Elixir FM | [stream # 1](https://radio.grupoelixir.es:9009/stream) - [stream # 2](https://radio.grupoelixir.es:9018/stream) - [stream # 3](https://radio.grupoelixir.es:9015/stream) - [stream # 4](https://radio.grupoelixir.es:9006/stream) | [web](https://grupoelixir.es) | [logo](https://graph.facebook.com/elixirfiestas/picture?width=200&height=200) | - | - |
+| Elixir FM | [stream # 1](https://radio.grupoelixir.es:9006/stream) - [stream # 2](https://radio.grupoelixir.es:9009/stream) - [stream # 3](https://radio.grupoelixir.es:9012/stream) - [stream # 4](https://radio.grupoelixir.es:9015/stream) | [web](https://grupoelixir.es) | [logo](https://graph.facebook.com/elixirfiestas/picture?width=200&height=200) | - | - |
 | Radio Sierra | [stream](https://srv7031.dns-lcinternet.com/8050/stream) | [web](https://www.radiosierra.es) | [logo](https://graph.facebook.com/RadioSierraFM/picture?width=200&height=200) | - | - |
 | Gozadera FM | [stream](https://azura.abcorp.es/radio/8030/live) | [web](https://gozadera.es) | [logo](https://graph.facebook.com/GozaderaSpain/picture?width=200&height=200) | GozaderaRadio.Radio | - |
 | Radio Puerto | [stream](https://enacast.com/radiopuerto/streams/HD) | [web](https://www.radiopuerto.fm) | [logo](https://graph.facebook.com/radiopuertofm/picture?width=200&height=200) | - | - |
@@ -236,7 +236,7 @@
 | Radio Cartaya | [stream](https://eu1.lhdserver.es:9237/stream) | [web](https://www.radiocartaya.es) | [logo](https://graph.facebook.com/radiocartaya/picture?width=200&height=200) | - | - |
 | Radio Martos | [stream](https://streaming2.elitecomunicacion.es:8234/stream) | [web](https://martos.es/radio-martos/emision-en-directo/) | [logo](https://graph.facebook.com/radiomartos/picture?width=200&height=200) | - | - |
 | Canal Málaga RTV | [m3u8](https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8) | [web](https://www.canalmalaga.es/videos/251322-directos-radio) | [logo](https://graph.facebook.com/CanalMalagaRTVMunicipal/picture?width=200&height=200) | - | - |
-| Cadena Luna | [stream](https://radio.almunecar360.com:8230/radio) | [web](https://www.cadenaluna.es) | [logo](https://graph.facebook.com/CadenaLunaRadio/picture?width=200&height=200) | - | - |
+| Cadena Luna | [stream](https://radio.cadenaluna.com:8010/radio) | [web](https://www.cadenaluna.es) | [logo](https://graph.facebook.com/CadenaLunaRadio/picture?width=200&height=200) | - | - |
 | La Más FM Almuñécar | [stream](https://streaming2.elitecomunicacion.es:8142/stream) | [web](https://lamasfm.com) | [logo](https://graph.facebook.com/LAMASFM/picture?width=200&height=200) | - | - |
 | La Mega FM Costa Tropical | [stream](https://streaming12.elitecomunicacion.es:8638/stream) | [web](https://www.lamegafmcostatropical.com) | [logo](https://graph.facebook.com/megacostatropical/picture?width=200&height=200) | - | - |
 | Latino FM | [mp3](http://185.23.192.118:8000/;stream.mp3) | [web](https://www.latinofm.es) | [logo](https://graph.facebook.com/LatinoFMmalaga/picture?width=200&height=200) | - | - |
@@ -271,7 +271,7 @@
 | Radio Nacional Aragón | [stream](https://dispatcher.rndfnk.com/crtve/rne1/ara/mp3/high) | [web](https://www.rtve.es/play/audios/programa/rne_ara-live/3893524/) | [logo](https://graph.facebook.com/radionacionalrne/picture?width=200&height=200) | RNE.Radio | - |
 | Radio 5 Aragón | [stream](https://dispatcher.rndfnk.com/crtve/rne5/zgz/mp3/high) | [web](https://www.rtve.es/play/audios/programa/rne5_ara/3894741/) | [logo](https://pbs.twimg.com/profile_images/2116820353640964096/JDGVKMUL_200x200.jpg) | RNE5.Radio | - |
 | Radio Marca Zaragoza | [stream](https://c6.auracast.net/radio/8020/rmzgz) | [web](https://www.marca.com/radio.html) | [logo](https://pbs.twimg.com/profile_images/827122534864805888/smEko-V6_200x200.jpg) | - | - |
-| SER Barbastro-Ainsa | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARBASTRO.mp3) | [web](https://cadenaser.com/radio-ainsa/) | [logo](https://graph.facebook.com/RadioBarbastroyAinsa/picture?width=200&height=200) | - | - |
+| SER Barbastro-Ainsa | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARBASTRO.mp3) | [web](https://cadenaser.com/radio-ainsa/) | [logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD21wEXzaDLe_v-irv0ifK6EDrNqiUCeqWkE5XIKkrlQ&s) | - | - |
 | SER Calatayud | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CALATAYUD.mp3) | [web](https://cadenaser.com/ser-calatayud/) | [logo](https://graph.facebook.com/SERCALATAYUD/picture?width=200&height=200) | S_Calatayud.Radio | - |
 | SER Cinco Villas | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CINCO_VILLAS.mp3) | [web](https://cadenaser.com/radio-cinco-villas/) | [logo](https://graph.facebook.com/CadenaSERCincoVillas/picture?width=200&height=200) | S_CincoVillas.Radio | - |
 | SER Huesca | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_HUESCA.mp3) | [web](https://cadenaser.com/radio-huesca/) | [logo](https://graph.facebook.com/Radiohuesca/picture?width=200&height=200) | S_Huesca.Radio | - |
@@ -335,7 +335,7 @@
 | Atlántico Radio | [stream](https://streaming.atlanticoradio.es/atlanticoradio) | [web](https://www.atlanticoradio.com) | [logo](https://pbs.twimg.com/profile_images/1672239769626066947/UNKgVm5I_200x200.png) | - | - |
 | Inolvidable FM | [stream](https://uk1.streamingpulse.com/ssl/inolvidablefm) | [web](https://inolvidablefm.es) | [logo](https://graph.facebook.com/inolvidablefmradio/picture?width=200&height=200) | - | - |
 | La Diez Radio | [stream](https://panel5.soydigital.fm/8030/stream) | [web](https://www.ladiez.es) | [logo](https://graph.facebook.com/ladiezradio/picture?width=200&height=200) | - | - |
-| Lancelot Radio | [m3u8](https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8) | [web](https://www.lancelot.es/radio.php) | [logo](https://graph.facebook.com/RadioLancelot/picture?width=200&height=200) | - | - |
+| Lancelot Radio | [m3u8](https://live.lancelot.tv/directo/lancelot.radio/1/index.m3u8) | [web](https://www.lancelot.es/radio.php) | [logo](https://graph.facebook.com/RadioLancelot/picture?width=200&height=200) | - | - |
 | Radio Guiniguada | [mp3](https://streamtotal.net/proxy/guiniguada/;.mp3) | [web](https://radioguiniguada.com) | [logo](https://graph.facebook.com/radioguiniguada/picture?width=200&height=200) | - | - |
 | Radio Gigante | [stream](https://server8.emitironline.com:18163/stream) | [web](https://radiogigante.com) | [logo](https://graph.facebook.com/radiogigantecanarias/picture?width=200&height=200) | - | - |
 | Radio Carnaval Tenerife | [stream](https://streamtotal.net/proxy/carnaval/stream) | [web](https://multicarnaval.com) | [logo](https://pbs.twimg.com/profile_images/1822943123116269568/mdyZg2c7_200x200.jpg) | - | - |
@@ -344,7 +344,7 @@
 | La Mueve | [stream](https://sunaer-stream.com:7113/LA_MUEVE_CADENA_HD) | [web](https://lamueve.com/radio-online/) | [logo](https://graph.facebook.com/lamueveradio/picture?width=200&height=200) | - | - |
 | 9 Radio | [stream](https://app.sonicpanelradio.com/8072/stream) | [web](https://9radio.es) | [logo](https://graph.facebook.com/9radiocanarias/picture?width=200&height=200) | - | - |
 | Radio 6 Tenerife | [stream](https://ns6.emisionlocal.com/proxy/radio6?mp=/stream) | [web](https://www.radio6tenerife.com) | [logo](https://graph.facebook.com/radio6tenerife/picture?width=200&height=200) | - | - |
-| Radio Marca Lanzarote | [m3u8](https://5c0956165db0b.streamlock.net/radio/marca.stream_aac/playlist.m3u8) | [web](https://lancelot.es/radio.php) | [logo](https://graph.facebook.com/RadioMarcaLanzarote/picture?width=200&height=200) | - | - |
+| Radio Marca Lanzarote | [m3u8](https://live.lancelot.tv/directo/radio.marca/1/index.m3u8) | [web](https://lancelot.es/radio.php) | [logo](https://graph.facebook.com/RadioMarcaLanzarote/picture?width=200&height=200) | - | - |
 
 ### Cantabria
 
@@ -474,7 +474,7 @@
 | Radio Aguilar FM | [stream](https://pr1cen101.emisionlocal.com/proxy/radioaguilar?mp=/stream) | [web](https://www.radioaguilar.com) | [logo](https://graph.facebook.com/213369399946/picture?width=200&height=200) | - | - |
 | Mortal FM | [stream](http://server2.20comunicacion.com:8044/stream) | [web](https://www.mortalfm.es/streaming-mortalfm-2/) | [logo](https://graph.facebook.com/mortalfm/picture?width=200&height=200) | - | - |
 | FM Bierzo | [stream](https://streaming12.elitecomunicacion.es/proxy/bierzofm/stream) | [web](https://www.fmbierzo.com) | [logo](https://graph.facebook.com/FMBierzoOFICIAL/picture?width=200&height=200) | - | - |
-| Radio Briviesca | [stream](https://topradio.uno/proxy/radiobriviesca/stream) | [web](https://www.radiobriviesca.com) | [logo](https://graph.facebook.com/RadioBriviesca/picture?width=200&height=200) | - | - |
+| Radio Briviesca | [stream](https://radios.blumhost.es:8034/stream) | [web](https://www.radiobriviesca.com) | [logo](https://graph.facebook.com/RadioBriviesca/picture?width=200&height=200) | - | - |
 | Radio Guardo | [mp3](https://stream.radioguardoamgu.org/radioguardo.mp3) | [web](https://radioguardoamgu.org) | [logo](https://graph.facebook.com/RadioGuardo/picture?width=200&height=200) | - | - |
 | Anda Onda Lerma | [stream](https://topradio.uno:8006/stream) | [web](https://andaonda.es) | [logo](https://graph.facebook.com/andaondalerma/picture?width=200&height=200) | - | - |
 | Power FM Valladolid | [stream](https://streaming.powerfmvalladolid.com:4430/stream) | [web](https://powerfmvalladolid.com) | [logo](https://graph.facebook.com/PowerFmValladolid/picture?width=200&height=200) | - | - |
@@ -487,7 +487,7 @@
 
 | Emisoras | Stream | Web | Logo | EPG ID | Info |
 | - | - | - | - | - | - |
-| 3CatInfo | [m3u8](https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8) | [web](https://www.3cat.cat/3cat/directes/3catinfo-radio/) | [logo](https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg) | CATInformacio.Radio | - |
+| 3CatInfo | [m3u8](https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8) | [web](https://www.3cat.cat/3cat/directes/3catinfo-radio/) | [logo](https://graph.facebook.com/3catinfo/picture?width=200&height=200) | CATInformacio.Radio | - |
 | Catalunya Música | [m3u8](https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/master.m3u8) | [web](https://www.3cat.cat/3cat/directes/catalunya-musica/) | [logo](https://pbs.twimg.com/media/Cr8W4UlW8AAD6B4?format=png&name=240x240) | CATMusica.Radio | - |
 | iCat | [m3u8](https://directes-radio-int.3catdirectes.cat/live-content/icat-hls/master.m3u8) | [web](https://www.3cat.cat/3cat/directes/icat/) | [logo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/ICat.cat.svg/250px-ICat.cat.svg.png) | iCAT.Radio | - |
 | Catalunya Ràdio Exclusiu | [m3u8](https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8) | [web](https://www.3cat.cat/3cat/directes/ocr1/) | [logo](https://graph.facebook.com/catradio/picture?width=200&height=200) | - | - |
@@ -706,7 +706,7 @@
 | Onda Cero Alzira | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALZIRAAAC.m3u8) | [web](https://www.ondacero.es/emisoras/comunidad-valenciana/alzira/directo/) | [logo](https://graph.facebook.com/ondacero/picture?width=200&height=200) | OC_Alzira.Radio | - |
 | Onda Cero Castellón | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CASTELLONAAC.m3u8) | [web](https://www.ondacero.es/emisoras/comunidad-valenciana/castellon/directo/) | [logo](https://graph.facebook.com/ondacerocastellon/picture?width=200&height=200) | OC_Castellon.Radio | - |
 | Onda Cero Elche | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ELCHEAAC.m3u8) | [web](https://www.ondacero.es/emisoras/comunidad-valenciana/elche/directo/) | [logo](https://graph.facebook.com/OCRElche/picture?width=200&height=200) | OC_Elche.Radio | - |
-| Onda Cero Gandia | [stream](https://one.cloudstreaming.eu/proxy/ondacero/stream) | [web](https://ondacerogandia.com) | [logo](https://graph.facebook.com/ondacerogandia/picture?width=200&height=200) | - | - |
+| Onda Cero Gandia | [stream](https://one.cloudstreaming.eu/proxy/ondacero/stream) | [web](https://ondacerogandia.com) | [logo](https://graph.facebook.com/ondacero/picture?width=200&height=200) | - | - |
 | Onda Cero Marina Baixa | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VILLAJOYOSAAAC.m3u8) | [web](https://www.ondacero.es/emisoras/comunidad-valenciana/marina-baixa/directo/) | [logo](https://graph.facebook.com/ondaceromarinabaixa/picture?width=200&height=200) | OC_MarinaBaixa.Radio | - |
 | Onda Cero Sagunto | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SAGUNTOAAC.m3u8) | [web](https://www.ondacero.es/emisoras/comunidad-valenciana/sagunto/directo/) | [logo](https://graph.facebook.com/onda.cerosagunto/picture?width=200&height=200) | OC_Sagunto.Radio | - |
 | Onda Cero Valencia | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VALENCIAAAC.m3u8) | [web](https://www.ondacero.es/emisoras/comunidad-valenciana/valencia/directo/) | [logo](https://pbs.twimg.com/profile_images/1511646785965637636/yzPzQC43_200x200.jpg) | OC_Valencia.Radio | - |
@@ -724,7 +724,7 @@
 | Dénia FM | [mp3](https://stream.serviciospararadios.es/listen/denia_fm/deniafm.mp3) | [web](https://marinaalta.es) | [logo](https://graph.facebook.com/deniafm92.5/picture?width=200&height=200) | - | - |
 | Torrevieja Radio | [stream](https://sonicpanel.globalstream.pro:10973/;) | [web](https://torreviejaradio.com) | [logo](https://graph.facebook.com/TorreviejaRadio107.1/picture?width=200&height=200) | - | - |
 | Alzira Ràdio | [mp3](https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3) | [web](https://alziraradio.com) | [logo](https://graph.facebook.com/alziraradio/picture?width=200&height=200) | - | - |
-| Play Radio Valencia | [mp3](https://radio1.serviciosderadio.com/listen/playradio/web.mp3) | [web](https://playradiovalencia.es) | [logo](https://graph.facebook.com/Playradiovalencia/picture?width=200&height=200) | - | - |
+| Play Radio Valencia | [stream](https://icecast-eu-1.cdn.enetres.net/playradio) | [web](https://playradiovalencia.es) | [logo](https://graph.facebook.com/Playradiovalencia/picture?width=200&height=200) | - | - |
 | La Jungla Radio Valencia | [mp3](https://azurasttp.es/listen/wepappnew/webappnew.mp3) | [web](https://lajunglavalencia.com) | [logo](https://pbs.twimg.com/profile_images/1471177408279728130/FhQG3Mle_200x200.jpg) | - | - |
 | Capital Radio Valencia | [m3u8](https://mdstrm.com/audio/67e287c809f9212593c3a7c5/live.m3u8) | [web](https://www.capitalradio.es/valencia) | [logo](https://pbs.twimg.com/profile_images/2089643893553831936/C-bJw3KZ_200x200.jpg) | - | - |
 | Relax FM | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/RELAX_FM.mp3) | [web](https://relaxfm.es) | [logo](https://pbs.twimg.com/profile_images/1629684463507570690/k6cWRSGU_200x200.jpg) | - | - |
@@ -1044,7 +1044,7 @@
 
 | Emisoras | Stream | Web | Logo | EPG ID | Info |
 | - | - | - | - | - | - |
-| Radio Exterior | [m3u8](https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main.m3u8) | [web](https://www.rtve.es/play/radio/radio-exterior/) | [logo](https://graph.facebook.com/RadioExterior/picture?width=200&height=200) | - | - |
+| Radio Exterior RNE | [m3u8](https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main.m3u8) | [web](https://www.rtve.es/play/radio/radio-exterior/) | [logo](https://graph.facebook.com/RadioExterior/picture?width=200&height=200) | - | - |
 | Ràdio Nacional d'Andorra | [m3u8](https://livesg.rtva.hiway.media/restreamer/rtva_client/gpu-f-c0-7/restreamer/outgest/578e48f3-c654-4638-948a-be990c90807b/manifest.m3u8) | [web](https://www.rtva.ad/en-directe/rna) | [logo](https://graph.facebook.com/rtva.andorra/picture?width=200&height=200) | - | - |
 | Andorra Música | [m3u8](https://livesg.rtva.hiway.media/restreamer/rtva_client/gpu-g-c0-3/restreamer/outgest/e2b4dcb0-7ae3-4335-992a-23ba82e529b3/manifest.m3u8) | [web](https://www.rtva.ad/en-directe/am) | [logo](https://graph.facebook.com/rtva.andorra/picture?width=200&height=200) | - | - |
 | SER Andorra | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ANDORRA.mp3) | [web](https://cadenaser.com/radio-ser-principat-d-andorra/) | [logo](https://pbs.twimg.com/profile_images/1573296068359585794/w5ceuwaR_200x200.jpg) | S_Andorra.Radio | - |
