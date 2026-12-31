@@ -129,6 +129,7 @@
 | Al cielo con ella (RTVE) | [m3u8 # 1](https://ztnr.rtve.es/ztnr/16862827.m3u8) - [m3u8 # 2](https://rtvelivestream.rtve.es/eventual/gofast/playm26_main.m3u8) | [web](https://www.rtve.es/play/videos/directo/canales-rtve/play-alcieloconella/) | [logo](https://graph.facebook.com/rtveplay/picture?width=200&height=200) | RTVE_PopUp.TV | - |
 | RTVE 70 años (RTVE) | [m3u8 # 1](https://ztnr.rtve.es/ztnr/17232941.m3u8) - [m3u8 # 2](https://rtvelivestream.rtve.es/eventual/gofast/playm28_main_dvr.m3u8) | [web](https://www.rtve.es/play/videos/directo/canales-rtve/play-rtve70/) | [logo](https://graph.facebook.com/rtveplay/picture?width=200&height=200) | RTVE_PopUp2.TV | - |
 | RTVE Navidad (RTVE) | [m3u8 # 1](https://ztnr.rtve.es/ztnr/16838746.m3u8) - [m3u8 # 2](https://rtvelivestream.rtve.es/eventual/gofast/playm25_main_dvr.m3u8) | [web](https://www.rtve.es/play/videos/directo/canales-lineales/play-navidad/) | [logo](https://graph.facebook.com/rtveplay/picture?width=200&height=200) | RTVE_PopUp3.TV | - |
+| José Mota (RTVE) | [m3u8 # 1](https://ztnr.rtve.es/ztnr/16464384.m3u8) - [m3u8 # 2](https://rtvelivestream.rtve.es/eventual/gofast/playm4_main.m3u8) | [web](https://www.rtve.es/play/videos/directo/canales-rtve/play-jose-mota/) | [logo](https://graph.facebook.com/rtveplay/picture?width=200&height=200) | RTVE_PopUp4.TV | - |
 | Comedia (Mediaset Infinity) | - | [web](https://www.mitele.es/directo/mitele-comedia/) | [logo](https://graph.facebook.com/MediasetInfinity/picture?width=200&height=200) | Mitele_Comedia.TV | EXTA |
 | En la calle (Mediaset Infinity) | - | [web](https://www.mitele.es/directo/mitele-en-la-calle/) | [logo](https://graph.facebook.com/MediasetInfinity/picture?width=200&height=200) | Mitele_Calle.TV | EXTA |
 | Top Series (Mediaset Infinity) | - | [web](https://www.mitele.es/directo/mitele-top-series/) | [logo](https://graph.facebook.com/MediasetInfinity/picture?width=200&height=200) | Mitele_Series.TV | EXTA |
@@ -470,7 +471,7 @@
 | Canal 56 | [m3u8](https://videos.canal56.com/directe/stream/index.m3u8) | [web](https://canal56.com/online/) | [logo](https://graph.facebook.com/canal56televisio/picture?width=200&height=200) | - | NONAV |
 | Tele Safor | [m3u8](https://video.telesafor.com/hls/video.m3u8) | [web](https://telesafor.com) | [logo](https://graph.facebook.com/Telesaforcom/picture?width=200&height=200) | - | - |
 | Univers TV | [m3u8](https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8) | [web](https://www.universvalencia.es) | [logo](https://graph.facebook.com/UniversValenciaDigital/picture?width=200&height=200) | - | - |
-| TV Almassora | [m3u8](https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8) | [web](https://www.tvalmassora.com/en-directo/en-directo-television-almassora/) | [logo](https://graph.facebook.com/tvalmassora/picture?width=200&height=200) | - | - |
+| TV Almassora | [m3u8](https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8) | [web](https://www.tvalmassora.com/en-directo/en-directo-television-almassora/) | [logo](https://graph.facebook.com/tvalmassora/picture?width=200&height=200) | TVAlmassora.TV | - |
 | Punt 3 Vall Uixó | [m3u8](https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8) | [web](https://www.punt3.es/Directo/) | [logo](https://graph.facebook.com/Punt3Television/picture?width=200&height=200) | Punt3.TV | - |
 | Tevequatre TV | [stream](https://player.twitch.tv/?channel=teve4televisionn&parent=play.tdtchannels.com) | [web](https://teve4.com/directe/) | [logo](https://pbs.twimg.com/profile_images/438700741801177088/MdnaVxtC_200x200.png) | - | EMB |
 | Onda 15 TV | [m3u8](https://cloudvideo.servers10.com:8081/8034/index.m3u8) | [web](https://onda15.es) | [logo](https://pbs.twimg.com/profile_images/452144347593465856/NWj5Y9hn_200x200.png) | - | - |
@@ -579,7 +580,7 @@
 | Canal | M3U8 | Web | Logo | EPG ID | Info |
 | - | - | - | - | - | - |
 | TPA7 | - | [web](https://www.rtpa.es/tpa-television) | [logo](https://graph.facebook.com/RTPAoficial/picture?width=200&height=200) | TPA.TV | EXTA |
-| Junta General del Principado de Asturias | [m3u8](https://wmserver.jgpa.es/live/_definst_/livestream2/playlist.m3u8) | [web](https://www.jgpa.es/emision-en-directo) | [logo](https://pbs.twimg.com/profile_images/2030898420681232384/TBZNbHLJ_200x200.jpg) | - | EVT |
+| Junta General del Principado de Asturias | [m3u8](https://wmserver.jgpa.es/live/_definst_/livestream2/playlist.m3u8) | [web](https://www.jgpa.es/emision-en-directo) | [logo](https://pbs.twimg.com/profile_images/2134951101023543296/iBKolTF7_200x200.jpg) | - | EVT |
 | Gobierno del Principado de Asturias | [youtube](https://www.youtube.com/channel/UCyssDZ4splBnG9_jD-FOpFA/live) | [web](https://actualidad.asturias.es) | [logo](https://graph.facebook.com/gobiernodeasturias/picture?width=200&height=200) | - | EMB,EVT |
 
 ### R. de Murcia
@@ -900,7 +901,7 @@
 | Venus Media Paraguay | [m3u8](https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8) | [web](https://www.venus.com.py/envivo) | [logo](https://yt3.ggpht.com/ytc/AIdro_nZWMwLdm_Ag4eNCbhhowHXvSupNE-bCpsLWmZte1tLLq8=s200) | - | - |
 | Top Latino TV Perú | - | [web](https://toplatino.net/tv/) | [logo](https://graph.facebook.com/toplatinotv/picture?width=200&height=200) | - | EXTA |
 | La Mega Mundial USA | [m3u8](https://server80.servistreaming.com:3477/stream/play.m3u8) | [web](https://www.lamegamundial.com) | [logo](https://graph.facebook.com/lamegaworldwide/picture?width=200&height=200) | - | - |
-| Retro Plus TV Chile | [m3u8](https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8) | [web](https://www.retroplustv.com/#se%C3%B1ales) | [logo](https://graph.facebook.com/retroplustv/picture?width=200&height=200) | - | - |
+| Retro Plus TV Chile | [m3u8](https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8) | [web](https://www.retroplustv.com/#se%C3%B1ales) | [logo](https://graph.facebook.com/retroplustv/picture?width=200&height=200) | - | - |
 | Portal Foxmix Chile | [m3u8](https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8) | [web](https://www.portalfoxmix.cl/tv/) | [logo](https://yt3.ggpht.com/ytc/AAUvwnj90kC8kqjZ69oiVT718JUs9iedB5o1w9cKfApo=s200) | - | - |
 | 30A Music USA | [m3u8 # EN](https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8) | [web](https://30a-tv.com/30a/30a-tv-music-channel/) | [logo](https://graph.facebook.com/30atv/picture?width=200&height=200) | - | - |
 | Spirit TV USA | [m3u8 # EN](https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8) | [web](https://myspirit.tv) | [logo](https://graph.facebook.com/MySpirittv/picture?width=200&height=200) | - | - |
